@@ -1,0 +1,14 @@
+[versions]
+# Версия Kotlin для всех модулей.
+kotlin = "2.3.0"
+# Версия плагина Caupain (визуализация зависимостей).
+caupain = "1.7.1"
+
+[libraries]
+# Здесь можно объявлять зависимости библиотек (catalog).
+
+[plugins]
+# Плагин Kotlin JVM.
+kotlin = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+# Плагин Caupain для анализа зависимостей.
+caupain = { id = "com.deezer.caupain", version.ref = "caupain" }

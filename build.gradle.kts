@@ -1,18 +1,7 @@
+// Корневой Gradle-скрипт: подключаем плагины через version catalog.
 plugins {
-    kotlin("jvm") version "2.3.0"
-}
-
-group = "org.example"
-version = "1.0-SNAPSHOT"
-
-repositories {
-    mavenCentral()
-}
-
-dependencies {
-    testImplementation(kotlin("test"))
-}
-
-tasks.test {
-    useJUnitPlatform()
+    // Плагин Kotlin доступен модулям, но не применяется глобально.
+    alias(libs.plugins.kotlin) apply false
+    // Плагин применяется к проекту, но не доступен модулям.
+    alias(libs.plugins.caupain)
 }
